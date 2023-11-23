@@ -1,6 +1,3 @@
-
-`home: true`
-
 L'architecture de notre projet suit la logique suivante :   
   
 Nous avons décider d'utiliser des objets **user** et **currentCourse** pour pouvoir transmettre, lire et modifier des données dans plusieurs activités différentes et facilement.  
